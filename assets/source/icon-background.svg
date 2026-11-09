@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Android adaptive icon BACKGROUND layer: a flat warm canvas, nothing else.
+  Export target: android-icon-background.png 1024x1024.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Ledgerly adaptive icon background</title>
+  <rect width="1024" height="1024" fill="#F7F4EE"/>
+</svg>

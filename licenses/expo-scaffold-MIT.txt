@@ -1,3 +1,6 @@
+This MIT licence covers only the create-expo-app scaffold code from which this
+project was generated. Ledgerly's own source is licensed under ../LICENSE.txt.
+
 The MIT License (MIT)
 
 Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)

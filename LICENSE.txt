@@ -1,0 +1,249 @@
+LEDGERLY - OFFLINE QUOTES & INVOICES STARTER
+COMMERCIAL SOURCE-CODE LICENCE
+
+Version 1.0.0
+Licensor: Prayas IT Consulting Services ("the Licensor")
+
+================================================================================
+NOTICE TO THE LICENSOR - OWNER-REVIEW DRAFT
+================================================================================
+This is a DRAFT prepared for your review. It has not been reviewed by a lawyer.
+
+Before you sell or distribute this template you should:
+
+  (a) have a qualified lawyer in your jurisdiction review these terms;
+  (b) insert the governing law and the courts or forum for disputes in section 11
+      (left blank on purpose - no jurisdiction has been invented for you);
+  (c) confirm whether an optional postal address should be added in section 12;
+      the verified support email is already included;
+  (d) confirm the entity name above is exactly your registered trading name;
+  (e) confirm that the single-purchaser / single-organisation grant in section 2
+      matches how you intend to sell, and whether the marketplace you sell
+      through imposes terms that take precedence;
+  (f) delete this notice block once the above is settled.
+
+Nothing in this file is legal advice.
+================================================================================
+
+
+1. DEFINITIONS
+
+   "Software" means the Ledgerly source code, configuration, documentation and
+   original artwork supplied by the Licensor, excluding Third-Party Components.
+
+   "Third-Party Components" means open-source software and other material that
+   the Software depends on or includes, each governed by its own licence. These
+   are listed in THIRD_PARTY_NOTICES.md.
+
+   "You" means the individual or legal entity that acquired a licence to the
+   Software.
+
+   "Application" means a software application You develop that incorporates the
+   Software, in whole or in part, in compiled or bundled form.
+
+
+2. GRANT OF LICENCE
+
+   Subject to Your compliance with this licence and payment of the applicable
+   fee, the Licensor grants You a worldwide, non-exclusive, non-transferable,
+   perpetual licence to:
+
+   2.1  use, copy and modify the Software;
+
+   2.2  create an unlimited number of Applications from the Software; and
+
+   2.3  distribute, publish, sell, license and otherwise commercially exploit
+        those Applications, free of charge or for a fee, through any channel,
+        including application stores.
+
+   This is a single-purchaser licence. If You are a legal entity, Your employees
+   and contractors may use the Software only while working on Applications for
+   that same legal entity. Separate legal entities must acquire separate
+   licences.
+
+   No royalty, revenue share or additional fee is payable to the Licensor on any
+   Application You distribute.
+
+
+3. RESTRICTIONS
+
+   You may NOT:
+
+   3.1  sell, resell, license, sublicense, rent, lease, lend, publish or
+        otherwise distribute the Software in its source form, or in any form
+        where the primary value delivered is the source code, templates,
+        components, design system or documentation themselves rather than a
+        working Application;
+
+   3.2  distribute the Software, in whole or in substantial part, as a template,
+        starter kit, boilerplate, scaffold, code generator, component library,
+        theme, tutorial series or training dataset, whether free or paid, and
+        whether or not modified;
+
+   3.3  publish the Software, in whole or in substantial part, in a public
+        source repository or any other publicly accessible location from which
+        the source can be obtained;
+
+   3.4  remove, obscure or alter any copyright, trademark or attribution notice
+        in the Software, or the contents of THIRD_PARTY_NOTICES.md;
+
+   3.5  use the Licensor's name, trading name, logo or trademarks to promote
+        Your Application, or in any way that suggests the Licensor endorses,
+        sponsors, supports or is responsible for Your Application, without the
+        Licensor's prior written permission; or
+
+   3.6  use the "Ledgerly" name or the Ledgerly logo as the name or branding of
+        Your Application, except where You have acquired those rights
+        separately in writing.
+
+   Modification does not create an exception to 3.1, 3.2 or 3.3. Changing the
+   colours, renaming files, translating comments or reorganising folders does
+   not make the Software Your template to redistribute.
+
+   Nothing in this section restricts Your use of version control, continuous
+   integration, private repositories, or sharing the Software with contractors
+   working on Your Applications, provided access remains private and those
+   persons are bound by terms at least as protective as this licence.
+
+
+4. OWNERSHIP
+
+   The Software is licensed, not sold. The Licensor retains all right, title and
+   interest in and to the Software, including all intellectual property rights,
+   except for the rights expressly granted in section 2.
+
+   You retain all right, title and interest in and to the code You write and the
+   Applications You build. This licence does not give the Licensor any rights in
+   Your Applications or Your data.
+
+
+5. THIRD-PARTY COMPONENTS
+
+   Third-Party Components are NOT licensed to You by the Licensor. They are
+   governed solely by their own licences, which are preserved in full and are
+   unaffected by this licence. Those rights are not restricted, extended or
+   replaced by anything in this document.
+
+   It is Your responsibility to comply with those licences in Your Applications.
+   THIRD_PARTY_NOTICES.md records the licences as verified at the date stated in
+   that file; You should re-verify after changing dependencies.
+
+
+6. NO SERVICE, NO UPDATES, NO SUPPORT
+
+   6.1  The Software is delivered as-is, as a one-time delivery of source code.
+
+   6.2  This licence does NOT include, and the Licensor does not promise:
+        technical support; bug fixes; maintenance; updates or new versions;
+        compatibility with future releases of Expo, React Native, React,
+        Android, iOS, any browser or any other platform; security patches; or
+        any service level or response time.
+
+   6.3  Any update, support or consulting arrangement is separate and must be
+        agreed in writing. If the Licensor voluntarily provides an update, doing
+        so creates no obligation to provide any further update.
+
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING BUT NOT LIMITED TO THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   NON-INFRINGEMENT, ACCURACY, AND ANY WARRANTY ARISING FROM COURSE OF DEALING
+   OR USAGE OF TRADE.
+
+   THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE IS ERROR-FREE, THAT IT WILL
+   OPERATE WITHOUT INTERRUPTION, THAT IT IS FIT FOR ANY PARTICULAR BUSINESS
+   PURPOSE, OR THAT IT MEETS ANY LEGAL, TAX, ACCOUNTING, INVOICING OR REGULATORY
+   REQUIREMENT IN ANY JURISDICTION.
+
+
+8. NOT PROFESSIONAL ADVICE; YOUR RESPONSIBILITY
+
+   8.1  The Software computes amounts using configurable percentage rates. It
+        does not implement, and must not be represented as implementing, any
+        specific tax regime, invoicing standard, e-invoicing scheme, record
+        retention rule or accounting standard.
+
+   8.2  The Software is not, and does not provide, tax, accounting, legal or
+        financial advice.
+
+   8.3  You are solely responsible for verifying that any Application You build
+        is accurate, lawful and compliant in every jurisdiction where You
+        distribute it, and for its testing, security, data protection, privacy
+        disclosures, store compliance, code signing and release.
+
+   8.4  The Software stores data locally and unencrypted, as described in
+        docs/KNOWN_LIMITATIONS.md. You are responsible for deciding whether that
+        is adequate for Your users and for disclosing it to them accurately.
+
+
+9. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, PUNITIVE OR
+   EXEMPLARY DAMAGES, OR FOR ANY LOSS OF PROFIT, REVENUE, BUSINESS, GOODWILL,
+   DATA OR ANTICIPATED SAVINGS, ARISING OUT OF OR RELATING TO THE SOFTWARE OR
+   THIS LICENCE, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT
+   LIABILITY OR OTHERWISE, AND EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGES.
+
+   THE LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THE
+   SOFTWARE OR THIS LICENCE SHALL NOT EXCEED THE AMOUNT YOU ACTUALLY PAID FOR
+   THE LICENCE.
+
+   Nothing in this licence excludes or limits liability that cannot lawfully be
+   excluded or limited, including liability for death or personal injury caused
+   by negligence, or for fraud or fraudulent misrepresentation. Some
+   jurisdictions do not allow certain exclusions, so parts of sections 7 and 9
+   may not apply to You; the remainder continues to apply.
+
+
+10. TERM AND TERMINATION
+
+   10.1  This licence is perpetual unless terminated.
+
+   10.2  It terminates automatically if You materially breach it and, where the
+         breach is capable of remedy, fail to remedy it within thirty (30) days
+         of written notice from the Licensor.
+
+   10.3  On termination You must stop using and distributing the Software in
+         source form and destroy all copies in Your possession.
+
+   10.4  Applications that You lawfully distributed before termination may
+         continue to be used and supported by their end users. The rights
+         granted in section 2.3 survive termination for those Applications.
+
+   10.5  Sections 3 through 9, and this section, survive termination.
+
+
+
+11. CONTACT
+
+   Licensor:  Prayas IT Consulting Services
+   Address:   Not provided; contact by email
+   Email:     support.prayasit@gmail.com
+
+   [LICENSOR TO CONFIRM whether a postal address is legally required for the
+   chosen sales channel and jurisdiction.]
+
+
+12. ENTIRE AGREEMENT; SEVERABILITY
+
+   13.1  This licence, together with THIRD_PARTY_NOTICES.md, is the entire
+         agreement between You and the Licensor regarding the Software, and
+         supersedes all prior proposals, representations and understandings.
+
+   13.2  Where You acquired the Software through a marketplace or reseller, that
+         marketplace's licence terms may apply in addition to or instead of this
+         document. The Licensor must confirm the final marketplace wording before
+         publication.
+
+   13.3  If any provision is held unenforceable, it shall be modified to the
+         minimum extent necessary to make it enforceable, and the remaining
+         provisions continue in full force.
+
+   13.4  A failure to enforce any provision is not a waiver of it.
+
+
+Copyright (c) 2026 Prayas IT Consulting Services. All rights reserved.

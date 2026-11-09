@@ -1,8 +1,3 @@
-import { registerRootComponent } from 'expo';
-
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// Custom entry point. Side effects and polyfills belong above the expo-router import,
+// which must stay last so the router registers the root component after setup.
+import 'expo-router/entry';

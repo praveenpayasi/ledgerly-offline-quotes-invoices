@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Android 13+ themed (monochrome) icon layer. A single solid colour is required;
+  the system recolours it to match the user's wallpaper theme.
+  Export target: android-icon-monochrome.png 1024x1024 (transparent background).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Ledgerly">
+  <title>Ledgerly monochrome icon</title>
+  <path d="M398 312 h96 v250 h172 v96 H398 Z" fill="#000000"/>
+  <rect x="398" y="686" width="232" height="26" rx="13" fill="#000000"/>
+</svg>
